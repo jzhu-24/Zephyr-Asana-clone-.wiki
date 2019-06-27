@@ -70,18 +70,22 @@
       },
     },
     commentLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+      1: {
+        likerId: 1,
+        commentId: 2,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      2: {
+        likerId: 2,
+        commentId: 1,
       },
     }
   },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username or password."],
+    taskForm: ["Task name cannot be blank"],
+  },
+  session: { currentUserId: 1 }
 ```
