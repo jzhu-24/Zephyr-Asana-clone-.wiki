@@ -36,6 +36,7 @@
 | type        | string     | not null                       |
 | project_id  | integer    | not null, indexed, foreign key |
 | completed   | boolean    | not null                       |
+| order       | integer    | not null
 
 ## `columns`
 
