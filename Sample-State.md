@@ -7,6 +7,7 @@
         username: "poorzhu"
         createdProjects: [1, 2],
         createdTasks: [3, 7, 13],
+        imgUrl: <url>
       },
     },
     projects: {
@@ -36,9 +37,12 @@
         description: "Improve at tech chasing so that opponents are less willing to take risks in neutral",
         creator_id: 1,
         owner_id: 1,
-        project_id: 1,
+        project_id: 2,
         parent_id: null,
         type: "task",
+        completed: false,
+        order: 1,
+        due_date: <date>,
       },
       2: {
         id: 2,
@@ -46,9 +50,12 @@
         description: null,
         creator_id: 1,
         owner_id: 1,
-        project_id: 1,
+        project_id: 2,
         parent_id: 1,
         type: "subtask",
+        completed: false,
+        order: 1,
+        due_date: <date>,
       },
     },
     comments: {
