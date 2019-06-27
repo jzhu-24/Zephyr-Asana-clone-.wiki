@@ -48,8 +48,17 @@
 | author_id   | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | not null, indexed, foreign key |
 | type        | string     | not null                       |
-| project_id  | integer    | not null, indexed, foreign key |
 | task_id     | integer    | not null, indexed, foreign key |
 | completed   | boolean    | not null                       |
 | order       | integer    | not null                       |
 | due_date    | date       | not null                       |
+
+## `story`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| task_id     | integer    | not null, indexed, foreign key |
+| content     | string     | not null                       |
+| timestamp   | datetime   | not null                       |
+| type        | string     | not null                       |
