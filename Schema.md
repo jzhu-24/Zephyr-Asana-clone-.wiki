@@ -23,6 +23,8 @@
 | owner_id    | integer    | not null, indexed, foreign key |
 | color       | string     | not null, indexed (?)          |
 | type        | string     | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
 
 ## `tasks`
 
@@ -38,6 +40,8 @@
 | completed   | boolean    | not null                       |
 | order       | integer    | not null                       |
 | due_date    | date       | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
 
 ## `subtasks`
 
@@ -53,12 +57,38 @@
 | order       | integer    | not null                       |
 | due_date    | date       | not null                       |
 
-## `story`
+## `stories`
 
 | column name | datat type | details                        |
 |-------------|------------|--------------------------------|
 | id          | integer    | not null, primary key          |
 | task_id     | integer    | not null, indexed, foreign key |
+| author_id   | integer    | not null, indexed, foreign key |
 | content     | string     | not null                       |
 | timestamp   | datetime   | not null                       |
 | type        | string     | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+## `comments`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| task_id     | integer    | not null, indexed, foreign key |
+| author_id   | integer    | not null, indexed, foreign key |
+| content     | string     | not null                       |
+| timestamp   | datetime   | not null                       |
+| type        | string     | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+## `commentLikes`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| comment_id  | integer    | not null, indexed, foreign key |
+| user_id     | string     | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
