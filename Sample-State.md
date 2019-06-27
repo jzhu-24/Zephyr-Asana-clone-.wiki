@@ -1,0 +1,85 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "poorzhu"
+        createdProjects: [1, 2],
+        createdTasks: [3, 7, 13],
+      },
+    },
+    projects: {
+      1: {
+        id: 1,
+        name: "Azhusa Full Stack Project",
+        description: "Project plan for a/A Full Stack Project - Asana clone",
+        creator_id: 1,
+        owner_id: 1,
+        color: "Blue",
+        type: "Board",
+      },
+      2: {
+        id: 2,
+        name: "Falcon Training",
+        description: "Project plan to be as good as Wizzrobe",
+        creator_id: 1,
+        owner_id: 1,
+        color: "Red",
+        type: "List",
+      },
+    },
+    tasks: {
+      1: {
+        id: 1,
+        name: "Improve at tech chasing",
+        description: "Improve at tech chasing so that opponents are less willing to take risks in neutral",
+        creator_id: 1,
+        owner_id: 1,
+        project_id: 1,
+        parent_id: null,
+        type: "task",
+      },
+      2: {
+        id: 2,
+        name: "Practice reaction tech chasing on a 20XX Falco cpu",
+        description: null,
+        creator_id: 1,
+        owner_id: 1,
+        project_id: 1,
+        parent_id: 1,
+        type: "subtask",
+      },
+    },
+    comments: {
+      1: {
+        id: 1,
+        task_id: 1,
+        author_id: 1,
+        content: "Question - should I work on edgeguarding first?",
+        timestamp: <datetime>,
+        type: "comment",
+      },
+      2: {
+        id: 2,
+        task_id: 1,
+        author_id: 2,
+        content: "I think reaction tech chasing is the way to go",
+        timestamp: <datetime>,
+        type: "comment",
+      },
+    },
+    commentLikes: {
+      10: {
+        likerId: 11,
+        chirpId: 1,
+      },
+      11: {
+        likerId: 25,
+        chirpId: 1,
+      },
+      12: {
+        likerId: 25,
+        chirpId: 3,
+      },
+    }
+  },
