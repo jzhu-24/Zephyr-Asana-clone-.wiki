@@ -19,9 +19,9 @@
 | id          | integer    | not null, primary key          |
 | name        | string     | not null, indexed, unique      |
 | description | text       | not null                       |
-| author_id   | integer    | not null, indexed, foreign key |
-| owner_id    | integer    | not null, indexed, foreign key |
-| color       | string     | not null, indexed (?)          |
+| creator_id  | integer    | not null, indexed, foreign key |
+| owner_id    | integer    | indexed, foreign key           |
+| color       | string     | not null                       |
 | type        | string     | not null                       |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
@@ -32,45 +32,19 @@
 |-------------|------------|--------------------------------|
 | id          | integer    | not null, primary key          |
 | name        | string     | not null                       |
-| description | text       | not null                       |
-| author_id   | integer    | not null, indexed, foreign key |
-| owner_id    | integer    | not null, indexed, foreign key |
+| description | text       |                                |
+| creator_id  | integer    | not null, indexed, foreign key |
+| owner_id    | integer    | indexed, foreign key           |
 | project_id  | integer    | not null, indexed, foreign key |
+| parent_id   | integer    | indexed, foreign key           |
 | type        | string     | not null                       |
 | completed   | boolean    | not null                       |
 | order       | integer    | not null                       |
-| due_date    | date       | not null                       |
+| due_date    | date       |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
-## `subtasks`
-
-| column name | datat type | details                        |
-|-------------|------------|--------------------------------|
-| id          | integer    | not null, primary key          |
-| description | text       | not null                       |
-| author_id   | integer    | not null, indexed, foreign key |
-| owner_id    | integer    | not null, indexed, foreign key |
-| type        | string     | not null                       |
-| task_id     | integer    | not null, indexed, foreign key |
-| completed   | boolean    | not null                       |
-| order       | integer    | not null                       |
-| due_date    | date       | not null                       |
-
-## `stories`
-
-| column name | datat type | details                        |
-|-------------|------------|--------------------------------|
-| id          | integer    | not null, primary key          |
-| task_id     | integer    | not null, indexed, foreign key |
-| author_id   | integer    | not null, indexed, foreign key |
-| content     | string     | not null                       |
-| timestamp   | datetime   | not null                       |
-| type        | string     | not null                       |
-| created_at  | datetime   | not null                       |
-| updated_at  | datetime   | not null                       |
-
-## `comments`
+## `comments/stories`
 
 | column name | datat type | details                        |
 |-------------|------------|--------------------------------|
@@ -89,6 +63,6 @@
 |-------------|------------|--------------------------------|
 | id          | integer    | not null, primary key          |
 | comment_id  | integer    | not null, indexed, foreign key |
-| user_id     | string     | not null                       |
+| user_id     | string     | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
