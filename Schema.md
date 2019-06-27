@@ -21,7 +21,7 @@
 | description | text       | not null                       |
 | author_id   | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | not null, indexed, foreign key |
-| color       | string     | not null                       |
+| color       | string     | not null, indexed (?)          |
 | type        | string     | not null                       |
 
 ## `tasks`
