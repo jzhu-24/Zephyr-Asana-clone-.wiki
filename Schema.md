@@ -24,6 +24,14 @@
 | color       | string     | not null, indexed (?)          |
 | type        | string     | not null                       |
 
+## `sections`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| name        | string     | not null                       |
+| project_id  | integer    | not null, indexed, foreign key |
+
 ## `tasks`
 
 | column name | datat type | details                        |
@@ -34,3 +42,13 @@
 | author_id   | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | not null, indexed, foreign key |
 | type        | string     | not null                       |
+| project_id  | integer    | not null, indexed, foreign key |
+
+## `SectionTask`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| section_id  | integer    | not null, indexed, foreign key |
+| task_id     | integer    | not null, indexed, foreign key |
+| order       | integer    | not null                       |
