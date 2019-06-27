@@ -35,6 +35,7 @@
 * index on `creator_id`
 * index on `owner_id`
 * color represents project color display
+* type represents "list" or "board" view
 
 ## `tasks`
 
