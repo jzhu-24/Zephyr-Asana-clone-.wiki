@@ -12,6 +12,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 ## `projects`
 
 | column name | data type  | details                        |
@@ -25,6 +29,12 @@
 | type        | string     | not null                       |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
+
+* creator_id and owner_id reference `users`
+* index on `name, unique: true`
+* index on `creator_id`
+* index on `owner_id`
+* color represents project color display
 
 ## `tasks`
 
@@ -44,6 +54,16 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
+* creator_id and owner_id reference `users`
+* parent_id references `tasks` (for subtasks)
+* index on `creator_id`
+* index on `owner_id`
+* index on `project_id`
+* index on `parent_id`
+* type determines if task is a `section` (list view) or `column` (board view) - make separate table?
+* order determines order of display (drag and drop?)
+
+
 ## `comments/stories`
 
 | column name | datat type | details                        |
@@ -57,6 +77,11 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
+* `author_id` references `users`
+* index on `task_id`
+* index on `author_id`
+* type refers to `comment` or `story` - make separate table?
+
 ## `commentLikes`
 
 | column name | datat type | details                        |
@@ -66,3 +91,7 @@
 | user_id     | string     | not null, indexed, foreign key |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
+
+* comment_id references `comments`
+* user_id references `users`
+* index on `[:comment_id, :user_id], unique: true`
