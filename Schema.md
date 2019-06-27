@@ -14,14 +14,15 @@
 
 ## `projects`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| name        | string    | not null, indexed, unique |
-| description | text      | not null                  |
-| owner       | integer   | not null                  |
-| color       | string    | not null                  |
-| type        | string    | not null                  |
+| column name | data type  | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| name        | string     | not null, indexed, unique      |
+| description | text       | not null                       |
+| author_id   | integer    | not null, indexed, foreign key |
+| owner_id    | integer    | not null, indexed, foreign key |
+| color       | string     | not null                       |
+| type        | string     | not null                       |
 
 ## `tasks`
 
