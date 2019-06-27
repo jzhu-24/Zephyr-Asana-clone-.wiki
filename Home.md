@@ -5,7 +5,7 @@ Welcome to the Azhusa wiki!
 Azhusa Live
 
 * MVP list
-* Schema
+* [Schema](https://github.com/poorzhu/Azhusa/wiki/Schema)
 * Sample State
 * Frontend routes and components
 * Backend routes
