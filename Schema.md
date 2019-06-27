@@ -21,6 +21,15 @@
 | description | text      | not null                  |
 | owner       | integer   | not null                  |
 | color       | string    | not null                  |
+| type        | string    | not null                  |
 
 ## `tasks`
 
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| name        | string     | not null                       |
+| body        | text       | not null                       |
+| author_id   | integer    | not null, indexed, foreign key |
+| owner_id    | integer    | not null, indexed, foreign key |
+| type        | string     | not null                       |
