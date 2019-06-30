@@ -48,22 +48,25 @@
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
 | project_id  | integer    | not null, indexed, foreign key |
+| column_id   | integer    | indexed, foreign key           |
 | parent_id   | integer    | indexed, foreign key           |
+| order       | integer    | not null                       |
 | type        | string     | not null                       |
 | completed   | boolean    | not null                       |
-| order       | integer    | not null                       |
 | due_date    | date       |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
 * `creator_id` and `owner_id` reference `users`
 * `parent_id` references `tasks` (for subtasks)
+* `column_id` references `tasks` (for column + task organization)
 * index on `creator_id`
 * index on `owner_id`
 * index on `project_id`
 * index on `parent_id`
-* type determines if task is a `column`, `task`, or `subtask`
+* index on `column_id`
 * `order` determines order of display for drag and drop
+* type determines if task is a `column`, `task`, or `subtask`
 
 ## `comments/stories`
 
