@@ -5,8 +5,8 @@
       1: {
         id: 1,
         username: "poorzhu"
-        createdProjects: [1, 2],
-        createdTasks: [3, 7, 13],
+        projects: [1, 2],
+        tasks: [3, 7, 13],
         imgUrl: <url>
       },
     },
@@ -15,7 +15,6 @@
         id: 1,
         name: "Azhusa Full Stack Project",
         description: "Project plan for a/A Full Stack Project - Asana clone",
-        creator_id: 1,
         owner_id: 1,
         color: "Blue",
         type: "Board",
@@ -24,7 +23,6 @@
         id: 2,
         name: "Falcon Training",
         description: "Project plan to be as good as Wizzrobe",
-        creator_id: 1,
         owner_id: 1,
         color: "Red",
         type: "List",
