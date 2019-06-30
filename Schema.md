@@ -27,7 +27,7 @@
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
 | color       | string     | not null                       |
-| type        | string     | not null                       |
+| view        | string     | not null                       |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
@@ -36,7 +36,7 @@
 * index on `creator_id`
 * index on `owner_id`
 * `color` represents _project_ _color_ _display_
-* `type` represents _list_ _or_ _board_ _view_
+* `view` represents _list_ or _board_ view
 
 ## `tasks`
 
@@ -62,7 +62,7 @@
 * index on `owner_id`
 * index on `project_id`
 * index on `parent_id`
-* type determines if task is a `section` (list view), `column` (board view), `task`, or `subtask`
+* type determines if task is a `column`, `task`, or `subtask`
 * `order` determines order of display for drag and drop
 
 ## `comments/stories`
