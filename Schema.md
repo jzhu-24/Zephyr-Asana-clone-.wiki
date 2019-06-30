@@ -34,8 +34,8 @@
 * index on `name, unique: true`
 * index on `creator_id`
 * index on `owner_id`
-* `color` represents _project color display_
-* `type` represents _list_ or _board_ view
+* `color` represents _project_ _color_ _display_
+* `type` represents _list_ _or_ _board_ _view_
 
 ## `tasks`
 
