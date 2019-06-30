@@ -61,9 +61,8 @@
 * index on `owner_id`
 * index on `project_id`
 * index on `parent_id`
-* type determines if task is a `section` (list view), `column` (board view), `task`, or `subtask` - make separate table?
-* order determines order of display (drag and drop?)
-
+* type determines if task is a `section` (list view), `column` (board view), `task`, or `subtask`
+* order determines order of display for drag and drop
 
 ## `comments/stories`
 
