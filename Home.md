@@ -8,4 +8,4 @@ Azhusa Live
 * [Schema](https://github.com/poorzhu/Azhusa/wiki/Schema)
 * [Sample State](https://github.com/poorzhu/Azhusa/wiki/Sample-State)
 * Frontend routes and components
-* Backend routes
+* [Backend routes](https://github.com/poorzhu/Azhusa/wiki/Backend-Routes)
