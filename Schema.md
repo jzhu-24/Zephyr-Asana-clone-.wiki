@@ -30,12 +30,12 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
-* creator_id and owner_id reference `users`
+* `creator_id` and `owner_id` reference `users`
 * index on `name, unique: true`
 * index on `creator_id`
 * index on `owner_id`
-* color represents project color display
-* type represents "list" or "board" view
+* `color` represents _project color display_
+* `type` represents _list_ or _board_ view
 
 ## `tasks`
 
@@ -55,14 +55,14 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
-* creator_id and owner_id reference `users`
-* parent_id references `tasks` (for subtasks)
+* `creator_id` and `owner_id` reference `users`
+* `parent_id` references `tasks` (for subtasks)
 * index on `creator_id`
 * index on `owner_id`
 * index on `project_id`
 * index on `parent_id`
 * type determines if task is a `section` (list view), `column` (board view), `task`, or `subtask`
-* order determines order of display for drag and drop
+* `order` determines order of display for drag and drop
 
 ## `comments/stories`
 
@@ -82,6 +82,57 @@
 * index on `author_id`
 * type refers to `comment` or `story` - make separate table?
 
+## `workspaces`
+
+| column name | datat type | details                   |
+|-------------|------------|---------------------------|
+| id          | integer    | not null, primary key     |
+| name        | string     | not null, indexed, unique |
+| created_at  | datetime   | not null                  |
+| updated_at  | datetime   | not null                  |
+
+## `workspaceProjects`
+
+| column name  | datat type | details                         |
+|--------------|------------|---------------------------------|
+| id           | integer    | not null, primary key           |
+| workspace_id | integer    | not null, indexed, foreign key  |
+| project_id   | integer    | not null, indexed, foreign key  |
+| created_at   | datetime   | not null                        |
+| updated_at   | datetime   | not null                        |
+
+* `workspace_id`references `workspace`
+* `project_id` references `project`
+* index on `[:workspace_id, :project_id], unique: true`
+
+## `workspaceUsers`
+
+| column name  | datat type | details                         |
+|--------------|------------|---------------------------------|
+| id           | integer    | not null, primary key           |
+| workspace_id | integer    | not null, indexed, foreign key  |
+| user_id      | integer    | not null, indexed, foreign key  |
+| created_at   | datetime   | not null                        |
+| updated_at   | datetime   | not null                        |
+
+* `workspace_id` references `workspace`
+* `user_id` references `user`
+* index on `[:workspace_id, :user_id], unique: true`
+
+## `projectFollows`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| project_id  | integer    | not null, indexed, foreign key |
+| user_id     | integer    | not null, indexed, foreign key |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+* `project_id` references `project`
+* `user_id` references `user`
+* index on `[:project_id, :user_id], unique: true`
+
 ## `commentLikes`
 
 | column name | datat type | details                        |
@@ -92,6 +143,6 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
-* comment_id references `comments`
-* user_id references `users`
+* `comment_id` references `comments`
+* `user_id` references `users`
 * index on `[:comment_id, :user_id], unique: true`
