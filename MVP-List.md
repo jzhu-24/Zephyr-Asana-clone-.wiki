@@ -11,7 +11,7 @@ Azhusa, an Asana clone, is a web application that allows users to easily manage 
 ## 3. Workspaces (07/06/2019, 1 day)
 
 * Logged in users can toggle between workspaces
-* Logged in users can only view projects that belong to the workspace they're in
+* Logged in users can only view projects that belong to the current workspace
 
 ## 4. Projects (07/07/2019, 1 day)
 
