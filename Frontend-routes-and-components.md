@@ -26,11 +26,11 @@ The following routes, defined in App, will render components between `NavBar`, `
     * `ColumnComponent`
       * `TaskIndex`
         * `TaskIndexItem`
-* `/projects/:projectId/:taskId`
-  * `TaskShow`
-  * `CommentsIndex`
-    * `CommentsIndexItem`
 * `/projects/:projectId/tasks/new`
   * `TaskForm`
 * `/projects/:projectId/tasks/edit`
   * `TaskForm`
+* `/projects/:projectId/:taskId`
+  * `TaskShow`
+  * `CommentsIndex`
+    * `CommentsIndexItem`
