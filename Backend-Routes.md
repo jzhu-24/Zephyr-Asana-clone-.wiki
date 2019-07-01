@@ -19,8 +19,11 @@
 * `PATCH /api/projects/:id` - edits a project
 * `DELETE /api/projects` - deletes a project
 
+### `columns`
+* `POST /api/columns` - creates a column
+* `PATCH /api/columns/:id` - edits a project
+
 ### `tasks`
-* `GET /api/tasks` - returns relevant tasks (filtered by `data`/`params`)
 * `GET /api/tasks/:id` - returns a task
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edits a task
