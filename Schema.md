@@ -138,7 +138,7 @@
 * index on `author_id`
 * type refers to `story` or `comment`
 
-## `projectFollows`
+## `projectFavorites`
 
 | column name | datat type | details                        |
 |-------------|------------|--------------------------------|
