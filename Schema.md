@@ -27,6 +27,7 @@
 | owner_id    | integer    | indexed, foreign key           |
 | color       | string     | not null                       |
 | view        | string     | not null                       |
+| columns     | array      |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
@@ -36,6 +37,7 @@
 * index on `owner_id`
 * `color` represents _project_ _color_ _display_
 * `view` represents _list_ or _board_ view
+* `columns` include an array of unique `columns`
 
 ## `columns`
 
@@ -44,13 +46,13 @@
 | id          | integer    | not null, primary key          |
 | name        | string     | not null                       |
 | project_id  | integer    | not null, indexed, foreign key |
-| order       | integer    | not null                       |
+| tasks       | array      |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
 * `project_id` references `projects`
-* index on `[:project_id, :order], unique: true`
-* `order` determines order of `column` within a `project`
+* index on `project_id`
+* `tasks` include an array of unique `tasks`
 
 ## `tasks`
 
@@ -64,8 +66,8 @@
 | project_id  | integer    | not null, indexed, foreign key |
 | column_id   | integer    | not null, indexed, foreign key |
 | parent_id   | integer    | indexed, foreign key           |
-| order       | integer    | not null                       |
-| type        | string     | not null                       |
+| subtask     | boolean    | not null                       |
+| subtasks    | array      |                                |
 | completed   | boolean    | not null                       |
 | due_date    | date       |                                |
 | created_at  | datetime   | not null                       |
@@ -75,13 +77,13 @@
 * `project_id` references `projects`
 * `parent_id` references `tasks` (for subtasks)
 * `column_id` references `tasks` (for column + task organization)
+* `subtasks` include an array of unique `subtasks`
 * index on `creator_id`
 * index on `owner_id`
 * index on `project_id`
-* index on `[:column_id, :order], unique: true`
+* index on `column_id`
 * index on `parent_id`
-* `order` determines order of `task` within a `column`
-* type determines if task is a `task` or `subtask`
+
 
 ## `workspaces`
 
@@ -102,7 +104,7 @@
 | created_at   | datetime   | not null                        |
 | updated_at   | datetime   | not null                        |
 
-* `workspace_id`references `workspace`
+* `workspace_id` references `workspace`
 * `project_id` references `project`
 * index on `[:workspace_id, :project_id], unique: true`
 
@@ -129,14 +131,14 @@
 | author_id   | integer    | not null, indexed, foreign key |
 | content     | string     | not null                       |
 | timestamp   | datetime   | not null                       |
-| type        | string     | not null                       |
+| story       | boolean    | not null                       |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
 * `author_id` references `users`
 * index on `task_id`
 * index on `author_id`
-* type refers to `story` or `comment`
+* `story` indicates if `story` is a `story` or `comment`
 
 ## `projectFavorites`
 
