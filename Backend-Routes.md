@@ -22,6 +22,7 @@
 ### `columns`
 * `POST /api/columns` - creates a column
 * `PATCH /api/columns/:id` - edits a project
+* `DELETE /api/columns/:id` - deletes a project
 
 ### `tasks`
 * `GET /api/tasks/:id` - returns a task
