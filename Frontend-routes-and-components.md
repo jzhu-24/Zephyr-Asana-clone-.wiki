@@ -30,7 +30,7 @@ The following routes, defined in App, will render components between `NavBar`, `
   * `TaskShow`
   * `CommentsIndex`
     * `CommentsIndexItem`
-* `/tasks/new`
+* `/projects/:projectId/tasks/new`
   * `TaskForm`
-* `/tasks/edit`
+* `/projects/:projectId/tasks/edit`
   * `TaskForm`
