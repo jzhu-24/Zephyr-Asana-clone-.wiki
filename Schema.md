@@ -13,7 +13,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -38,6 +37,21 @@
 * `color` represents _project_ _color_ _display_
 * `view` represents _list_ or _board_ view
 
+## `columns`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| name        | string     | not null                       |
+| project_id  | integer    | not null, indexed, foreign key |
+| order       | integer    | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+* `project_id` references `projects`
+* index on `[:project_id, :order], unique: true`
+* `order` determines order of `column` within a `project`
+
 ## `tasks`
 
 | column name | datat type | details                        |
@@ -48,7 +62,7 @@
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
 | project_id  | integer    | not null, indexed, foreign key |
-| column_id   | integer    | indexed, foreign key           |
+| column_id   | integer    | not null, indexed, foreign key |
 | parent_id   | integer    | indexed, foreign key           |
 | order       | integer    | not null                       |
 | type        | string     | not null                       |
@@ -64,28 +78,10 @@
 * index on `creator_id`
 * index on `owner_id`
 * index on `project_id`
-* index on `column_id`
+* index on `[:column_id, :order], unique: true`
 * index on `parent_id`
-* `order` determines order of `column` or `task`
-* type determines if task is a `column`, `task`, or `subtask`
-
-## `comments/stories`
-
-| column name | datat type | details                        |
-|-------------|------------|--------------------------------|
-| id          | integer    | not null, primary key          |
-| task_id     | integer    | not null, indexed, foreign key |
-| author_id   | integer    | not null, indexed, foreign key |
-| content     | string     | not null                       |
-| timestamp   | datetime   | not null                       |
-| type        | string     | not null                       |
-| created_at  | datetime   | not null                       |
-| updated_at  | datetime   | not null                       |
-
-* `author_id` references `users`
-* index on `task_id`
-* index on `author_id`
-* type refers to `comment` or `story` - make separate table?
+* `order` determines order of `task` within a `column`
+* type determines if task is a `task` or `subtask`
 
 ## `workspaces`
 
@@ -123,6 +119,24 @@
 * `workspace_id` references `workspace`
 * `user_id` references `user`
 * index on `[:workspace_id, :user_id], unique: true`
+
+## `stories`
+
+| column name | datat type | details                        |
+|-------------|------------|--------------------------------|
+| id          | integer    | not null, primary key          |
+| task_id     | integer    | not null, indexed, foreign key |
+| author_id   | integer    | not null, indexed, foreign key |
+| content     | string     | not null                       |
+| timestamp   | datetime   | not null                       |
+| type        | string     | not null                       |
+| created_at  | datetime   | not null                       |
+| updated_at  | datetime   | not null                       |
+
+* `author_id` references `users`
+* index on `task_id`
+* index on `author_id`
+* type refers to `story` or `comment`
 
 ## `projectFollows`
 
