@@ -30,4 +30,4 @@ Azhusa, an Asana clone, is a web application that allows users to easily manage 
 * Logged in users can comment on tasks
 * Stories will be automatically generated when major changes to tasks occur
 
-## 7. Production README (06/12/2018, 0.5 days)
+## 7. Production README (07/12/2018, 0.5 days)
