@@ -10,16 +10,12 @@ The following routes, defined in App, will render components between `NavBar`, `
 * `/`
   * `Splash`
 * `/signup`
+  * `Splash`
   * `SessionForm`
 * `/login`
+  * `Splash`
   * `SessionForm`
-* `/new`
-  * `WorkspaceForm`
-* `/:workdspaceId/edit`
-  * `WorkspaceForm`
-* `/:workdspaceId/:projectId/edit`
-  * `ProjectForm`
-* `/:workdspaceId/projects`
+* `/:workdspaceId`
   * `ProjectIndex`
     * `ProjectIndexItem`
 * `/:workdspaceId/:projectId`
@@ -28,11 +24,7 @@ The following routes, defined in App, will render components between `NavBar`, `
       * `ColumnIndexItem`
         * `TaskIndex`
           * `TaskIndexItem`
-* `/:workdspaceId/:projectId/tasks/new`
-  * `TaskForm`
-* `/:workdspaceId/:projectId/:taskId/edit`
-  * `TaskForm`
 * `/:workdspaceId/:projectId/:taskId`
   * `TaskShow`
-  * `CommentsIndex`
-    * `CommentsIndexItem`
+  * `StoryIndex`
+    * `StoryIndexItem`
