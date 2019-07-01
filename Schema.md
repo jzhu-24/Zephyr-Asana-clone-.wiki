@@ -102,8 +102,8 @@
 | created_at   | datetime   | not null                        |
 | updated_at   | datetime   | not null                        |
 
-* `workspace_id` references `workspace`
-* `project_id` references `project`
+* `workspace_id` references `workspaces`
+* `project_id` references `projects`
 * index on `[:workspace_id, :project_id], unique: true`
 
 ## `workspaceUsers`
@@ -116,8 +116,8 @@
 | created_at   | datetime   | not null                        |
 | updated_at   | datetime   | not null                        |
 
-* `workspace_id` references `workspace`
-* `user_id` references `user`
+* `workspace_id` references `workspaces`
+* `user_id` references `users`
 * index on `[:workspace_id, :user_id], unique: true`
 
 ## `stories`
@@ -148,8 +148,8 @@
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
-* `project_id` references `project`
-* `user_id` references `user`
+* `project_id` references `projects`
+* `user_id` references `users`
 * index on `[:project_id, :user_id], unique: true`
 
 ## `commentLikes`
