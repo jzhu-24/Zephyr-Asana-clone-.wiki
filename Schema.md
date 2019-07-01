@@ -58,14 +58,15 @@
 | updated_at  | datetime   | not null                       |
 
 * `creator_id` and `owner_id` reference `users`
+* `project_id` references `projects`
 * `parent_id` references `tasks` (for subtasks)
 * `column_id` references `tasks` (for column + task organization)
 * index on `creator_id`
 * index on `owner_id`
 * index on `project_id`
-* index on `parent_id`
 * index on `column_id`
-* `order` determines order of display for drag and drop
+* index on `parent_id`
+* `order` determines order of `column` or `task`
 * type determines if task is a `column`, `task`, or `subtask`
 
 ## `comments/stories`
