@@ -128,7 +128,6 @@
 | task_id     | integer    | not null, indexed, foreign key |
 | author_id   | integer    | not null, indexed, foreign key |
 | content     | string     | not null                       |
-| timestamp   | datetime   | not null                       |
 | story       | boolean    | not null                       |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
