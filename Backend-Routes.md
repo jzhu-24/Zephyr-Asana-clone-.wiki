@@ -17,15 +17,14 @@
 * `GET /api/projects/:id` - returns a project
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edits a project
-* `DELETE /api/projects` - deletes a project
+* `DELETE /api/projects/:id` - deletes a project
 
 ### `columns`
 * `POST /api/columns` - creates a column
-* `PATCH /api/columns/:id` - edits a project
-* `DELETE /api/columns/:id` - deletes a project
+* `PATCH /api/columns/:id` - edits a column
+* `DELETE /api/columns/:id` - deletes a column
 
 ### `tasks`
-* `GET /api/tasks/:id` - returns a task
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edits a task
-* `DELETE /api/tasks` - deletes a task
+* `DELETE /api/tasks/:id` - deletes a task
