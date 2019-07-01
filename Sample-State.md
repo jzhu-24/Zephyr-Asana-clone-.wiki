@@ -4,10 +4,18 @@
     users: {
       1: {
         id: 1,
-        username: "poorzhu"
-        projects: [1, 2],
-        tasks: [3, 7, 13],
+        first_name: "Julian",
+        last_name: "Zhu",
+        favorited_projects: [1, 2],
         imgUrl: <url>
+      },
+    },
+    workspaces: {
+      1: {
+        id: 1,
+        name: "Engineering",
+        projects: [1, 2],
+        users: [1, 2, 4, 6, 9]
       },
     },
     projects: {
@@ -16,18 +24,46 @@
         name: "Azhusa Full Stack Project",
         description: "Project plan for a/A Full Stack Project - Asana clone",
         owner_id: 1,
-        color: "Blue",
-        type: "Board",
+        color: "Pink",
+        view: "Board",
+        columns: [1, 2, 4],
+        tasks: [1, 2, 4, 8, 9]
       },
       2: {
         id: 2,
         name: "Falcon Training",
         description: "Project plan to be as good as Wizzrobe",
         owner_id: 1,
+        color: "Blue",
+      },
+      3: {
+        id: 3,
+        name: "Marth Training",
+        description: "Project plan to be as good as Zain",
+        owner_id: 1,
         color: "Red",
-        type: "List",
       },
     },
+    columns: {
+      1: {
+         id: 1,
+         name: "Planning",
+         project_id: "2",
+         order: "1"
+      },
+      2: {
+         id: 2,
+         name: "In-progress",
+         project_id: "2",
+         order: "2"
+      },
+      3: {
+         id: 3,
+         name: "Completed",
+         project_id: "2",
+         order: "3"
+      },         
+    }
     tasks: {
       1: {
         id: 1,
@@ -36,10 +72,11 @@
         creator_id: 1,
         owner_id: 1,
         project_id: 2,
+        column_id: 1,
         parent_id: null,
-        type: "task",
-        completed: false,
         order: 1,
+        type: "task",
+        completed: true,
         due_date: <date>,
       },
       2: {
@@ -49,10 +86,11 @@
         creator_id: 1,
         owner_id: 1,
         project_id: 2,
+        column_id: 2,
         parent_id: 1,
-        type: "subtask",
-        completed: false,
         order: 1,
+        type: "task",
+        completed: false,
         due_date: <date>,
       },
     },
