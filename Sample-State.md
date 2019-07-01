@@ -49,19 +49,16 @@
          id: 1,
          name: "Planning",
          project_id: "2",
-         order: "1"
       },
       2: {
          id: 2,
          name: "In-progress",
          project_id: "2",
-         order: "2"
       },
       3: {
          id: 3,
          name: "Completed",
-         project_id: "2",
-         order: "3"
+         project_id: "2"
       },         
     }
     tasks: {
@@ -74,8 +71,8 @@
         project_id: 2,
         column_id: 1,
         parent_id: null,
-        order: 1,
-        type: "task",
+        subtask: false,
+        subtasks: [],
         completed: true,
         due_date: <date>,
       },
@@ -88,8 +85,8 @@
         project_id: 2,
         column_id: 2,
         parent_id: 1,
-        order: 1,
-        type: "task",
+        subtask: false,
+        subtasks: [],
         completed: false,
         due_date: <date>,
       },
@@ -99,27 +96,19 @@
         id: 1,
         task_id: 1,
         author_id: 1,
-        content: "Question - should I work on edgeguarding first?",
+        content: "Should I work on edgeguarding first?",
         timestamp: <datetime>,
-        type: "comment",
+        story: false,
+        likes: [1, 3, 5]
       },
       2: {
         id: 2,
         task_id: 1,
         author_id: 2,
-        content: "I think reaction tech chasing is the way to go",
+        content: "I think reaction tech chasing is the way to go.",
         timestamp: <datetime>,
-        type: "comment",
-      },
-    },
-    commentLikes: {
-      1: {
-        likerId: 1,
-        commentId: 2,
-      },
-      2: {
-        likerId: 2,
-        commentId: 1,
+        story: false,
+        likes: [1]
       },
     }
   },
