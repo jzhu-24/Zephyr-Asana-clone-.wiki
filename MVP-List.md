@@ -10,19 +10,18 @@ Azhusa, an Asana clone, is a web application that allows users to easily manage 
 
 ## 3. Workspaces (07/06/2019, 1 day)
 
+* Logged in users can create new/edit/delete workspaces
 * Logged in users can toggle between workspaces
 * Logged in users can only view projects that belong to the current workspace
 
 ## 4. Projects (07/07/2019, 1 day)
 
-* Logged in users can create projects
+* Logged in users can create/edit/delete projects
 * Logged in users can view a list of projects
-* Logged in users can edit projects
-* Logged in users can delete projects
 
 ## 5. Columns + Tasks (07/10/2019, 3 days)
 
-* Logged in users can create columns and tasks for projects
+* Logged in users can create/edit/delete columns and tasks for projects
 * Logged in users can add information (title, body, owner, due date, etc) to tasks
 * Logged in users can drag and drop columns and tasks
 
