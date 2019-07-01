@@ -28,6 +28,6 @@
 * `DELETE /api/columns/:id` - deletes a column
 
 ### `tasks`
-* `POST /api/:workspace_id/:project_id/tasks` - creates a task
+* `POST /api/:workspace_id/:project_id/:column_id/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edits a task
 * `DELETE /api/tasks/:id` - deletes a task
