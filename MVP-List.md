@@ -1,4 +1,3 @@
-# MVP List
 Azhusa, an Asana clone, is a web application that allows users to easily manage workflows, projects, and more.
 
 ## 1. Hosting on Heroku (06/03/2019)
