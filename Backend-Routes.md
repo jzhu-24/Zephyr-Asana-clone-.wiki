@@ -11,6 +11,8 @@
 * `DELETE /api/session` - log out
 
 ### `workspaces`
+* `GET /api/workspaces/` - returns relevant workspaces
+* `GET /api/workspaces/:id` - returns a workspace
 * `POST /api/workspaces` - creates a workspace
 * `PATCH /api/workspaces/:id` - edits a workspace
 * `DELETE /api/workspaces/:id` - deletes a workspace
