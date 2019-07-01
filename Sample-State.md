@@ -120,4 +120,5 @@
     taskForm: ["Task name cannot be blank"],
   },
   session: { currentUserId: 1 }
+}
 ```
