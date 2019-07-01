@@ -13,24 +13,28 @@ The following routes, defined in App, will render components between `NavBar`, `
   * `SessionForm`
 * `/login`
   * `SessionForm`
-* `/projects/new`
+* `/workspaces/new`
+  * `WorkspaceForm`
+* `/workspaces/new`
   * `ProjectForm`
-* `/projects/:projectId/edit`
+* `/workspaces/:workdspaceId/edit`
   * `ProjectForm`
-* `/projects`
+* `/workspaces/:workdspaceId/projects/:projectId/edit`
+  * `ProjectForm`
+* `/workspaces/:workdspaceId/projects`
   * `ProjectIndex`
     * `ProjectIndexItem`
-* `/projects/:projectId`
+* `/workspaces/:workdspaceId/projects/:projectId`
   * `ProjectShow`
     * `ColumnIndex`
       * `ColumnIndexItem`
         * `TaskIndex`
           * `TaskIndexItem`
-* `/projects/:projectId/tasks/new`
+* `/workspaces/:workdspaceId/projects/:projectId/tasks/new`
   * `TaskForm`
-* `/projects/:projectId/:taskId/edit`
+* `/workspaces/:workdspaceId/projects/:projectId/:taskId/edit`
   * `TaskForm`
-* `/projects/:projectId/:taskId`
+* `/workspaces/:workdspaceId/projects/:projectId/:taskId`
   * `TaskShow`
   * `CommentsIndex`
     * `CommentsIndexItem`
