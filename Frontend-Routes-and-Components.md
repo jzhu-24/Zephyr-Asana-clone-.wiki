@@ -14,9 +14,9 @@ The following routes, defined in App, will render components between `NavBar`, `
 * `/login`
   * `SessionForm`
 * `/workspaces/new`
-  * `ProjectForm`
+  * `WorkspaceForm`
 * `/workspaces/:workdspaceId/edit`
-  * `ProjectForm`
+  * `WorkspaceForm`
 * `/workspaces/:workdspaceId/projects/:projectId/edit`
   * `ProjectForm`
 * `/workspaces/:workdspaceId/projects`
