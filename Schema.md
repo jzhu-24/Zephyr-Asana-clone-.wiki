@@ -92,7 +92,7 @@
 | created_at  | datetime   | not null                  |
 | updated_at  | datetime   | not null                  |
 
-## `workspaceProjects`
+## `workspace_projects`
 
 | column name  | datat type | details                         |
 |--------------|------------|---------------------------------|
@@ -106,7 +106,7 @@
 * `project_id` references `projects`
 * index on `[:workspace_id, :project_id], unique: true`
 
-## `workspaceUsers`
+## `workspace_users`
 
 | column name  | datat type | details                         |
 |--------------|------------|---------------------------------|
@@ -138,7 +138,7 @@
 * index on `author_id`
 * `story` indicates if `story` is a `story` or `comment`
 
-## `projectFavorites`
+## `project_favorites`
 
 | column name | datat type | details                        |
 |-------------|------------|--------------------------------|
@@ -152,7 +152,7 @@
 * `user_id` references `users`
 * index on `[:project_id, :user_id], unique: true`
 
-## `commentLikes`
+## `comment_likes`
 
 | column name | datat type | details                        |
 |-------------|------------|--------------------------------|
