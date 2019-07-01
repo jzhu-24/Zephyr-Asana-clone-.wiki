@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between `NavBar`, `
   * `SessionForm`
 * `/projects/new`
   * `ProjectForm`
-* `/projects/edit`
+* `/projects/:projectId/edit`
   * `ProjectForm`
 * `/projects`
   * `ProjectIndex`
@@ -29,7 +29,7 @@ The following routes, defined in App, will render components between `NavBar`, `
           * `TaskIndexItem`
 * `/projects/:projectId/tasks/new`
   * `TaskForm`
-* `/projects/:projectId/tasks/edit`
+* `/projects/:projectId/:taskId/edit`
   * `TaskForm`
 * `/projects/:projectId/:taskId`
   * `TaskShow`
