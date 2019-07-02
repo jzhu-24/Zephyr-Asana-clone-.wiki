@@ -24,7 +24,10 @@ The following routes, defined in App, will render components between `NavBar`, `
       * `ColumnIndexItem`
         * `TaskIndex`
           * `TaskIndexItem`
+* `/:workspaceId/project/new`
+  * `ProjectForm`
 * `/:workspaceId/:projectId/:taskId`
   * `TaskShow`
   * `StoryIndex`
     * `StoryIndexItem`
+
