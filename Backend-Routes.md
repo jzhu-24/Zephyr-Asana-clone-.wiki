@@ -25,11 +25,15 @@
 * `DELETE /api/projects/:id` - deletes a project
 
 ### `columns`
+* `GET /api/workspaces/:workspace_id/projects/:project_id/columns` - returns relevant columns
+* `GET /api/columns/:id` - returns a workspace
 * `POST /api/workspaces/:workspace_id/projects/:project_id/columns` - creates a column
 * `PATCH /api/columns/:id` - edits a column
 * `DELETE /api/columns/:id` - deletes a column
 
 ### `tasks`
+* `GET /api/workspaces/:workspace_id/projects/:project_id/columns/:column_id/tasks` - returns relevant tasks
+* `GET /api/tasks/:id` - returns a task
 * `POST /api/workspaces/:workspace_id/projects/:project_id/columns/:column_id/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edits a task
 * `DELETE /api/tasks/:id` - deletes a task
