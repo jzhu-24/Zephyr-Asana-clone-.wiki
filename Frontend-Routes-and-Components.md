@@ -18,14 +18,14 @@ The following routes, defined in App, will render components between `NavBar`, `
 * `/:workspaceId`
   * `ProjectIndex`
     * `ProjectIndexItem`
+* `/:workspaceId/project/new`
+  * `ProjectForm`
 * `/:workspaceId/:projectId`
   * `ProjectShow`
     * `ColumnIndex`
       * `ColumnIndexItem`
         * `TaskIndex`
           * `TaskIndexItem`
-* `/:workspaceId/project/new`
-  * `ProjectForm`
 * `/:workspaceId/:projectId/:taskId`
   * `TaskShow`
   * `StoryIndex`
