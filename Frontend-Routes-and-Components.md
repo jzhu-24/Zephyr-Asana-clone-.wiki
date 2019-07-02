@@ -3,8 +3,9 @@ Our components are organized as follows:
   * `App`
     * `NavBar`
     * `Header`
-    * (main component goes here)
     * `Footer`
+    * `ProfileComponent`
+    * (main component goes here)
 
 The following routes, defined in App, will render components between `NavBar`, `Header` and `Footer`.
 * `/`
