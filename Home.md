@@ -1,4 +1,4 @@
-Welcome to the Azhusa wiki!
+Welcome to the Zephyr wiki!
 
 # Zephyr Design Docs
 
