@@ -2,13 +2,13 @@ Zephyr, an Asana clone, is a web application that allows users to easily manage 
 
 ## 1. Hosting on Heroku (07/03/2019, 1 day)
 
-## 2. New account creation, login, and guest/demo login (07/05/2019, 2 days)
+## 2. New account creation, login, and guest/demo login (07/04/2019, 1 days)
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating or viewing projects)
 
-## 3. Workspaces (07/06/2019, 1 day)
+## 3. Workspaces (07/06/2019, 2 days)
 
 * Logged in users can create new/edit/delete workspaces
 * Logged in users can toggle between workspaces
