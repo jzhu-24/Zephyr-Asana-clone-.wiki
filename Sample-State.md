@@ -21,7 +21,7 @@
     projects: {
       1: {
         id: 1,
-        name: "Azhusa Full Stack Project",
+        name: "Zephyr Full Stack Project",
         description: "Project plan for a/A Full Stack Project - Asana clone",
         ownerId: 1,
         color: "Pink",
