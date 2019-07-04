@@ -1,4 +1,4 @@
-Azhusa, an Asana clone, is a web application that allows users to easily manage workflows, projects, and more.
+Zephyr, an Asana clone, is a web application that allows users to easily manage workflows, projects, and more.
 
 ## 1. Hosting on Heroku (07/03/2019, 1 day)
 
