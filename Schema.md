@@ -119,6 +119,7 @@
 * `workspace_id` references `workspaces`
 * `user_id` references `users`
 * index on `[:workspace_id, :user_id], unique: true`
+* index on `:user_id`
 
 ## `stories`
 
