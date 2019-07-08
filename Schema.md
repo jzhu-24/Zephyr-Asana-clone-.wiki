@@ -23,9 +23,9 @@
 | description | text       | not null                       |
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
-| color       | string     | not null                       |
-| view        | string     | not null                       |
-| columns     | array      |                                |
+| color       | string     | default: "red"                 |
+| view        | string     | default: "board"               |
+| columns     | array      | default: []                    |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
 
