@@ -31,5 +31,3 @@ The following routes, defined in App, will render components between `NavBar`, `
   * `TaskShow`
   * `StoryIndex`
     * `StoryIndexItem`
-
-Flesh out workspace routes
