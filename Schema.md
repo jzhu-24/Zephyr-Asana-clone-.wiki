@@ -20,7 +20,7 @@
 |-------------|------------|--------------------------------|
 | id          | integer    | not null, primary key          |
 | name        | string     | not null                       |
-| description | text       | not null                       |
+| description | text       |                                |
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
 | color       | string     | default: "red"                 |
