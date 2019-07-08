@@ -23,6 +23,7 @@
 | description | text       |                                |
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
+| workspace_id| integer    | indexed, foreign key           |
 | color       | string     | default: "red"                 |
 | view        | string     | default: "board"               |
 | columns     | array      | default: []                    |
@@ -30,6 +31,7 @@
 | updated_at  | datetime   | not null                       |
 
 * `creator_id` and `owner_id` reference `users`
+* `workspace_id` reference `workspaces`
 * index on `name, unique: true`
 * index on `creator_id`
 * index on `owner_id`
