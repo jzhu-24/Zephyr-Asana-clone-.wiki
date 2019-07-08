@@ -12,12 +12,12 @@ Zephyr, an Asana clone, is a web application that allows users to easily manage 
 
 * Logged in users can create new/edit/delete workspaces
 * Logged in users can toggle between workspaces
-* Logged in users can only view projects that belong to the current workspace
 
 ## 4. Projects (07/07/2019, 1 day)
 
 * Logged in users can create/edit/delete projects
 * Logged in users can view a list of projects
+* Logged in users can only view projects that belong to the current workspace
 
 ## 5. Columns + Tasks (07/10/2019, 3 days)
 
