@@ -64,8 +64,7 @@
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
 | column_id   | integer    | not null, indexed, foreign key |
-| parent_id   | integer    | indexed, foreign key           |
-| subtask     | boolean    | not null                       |
+| task_id     | integer    | indexed, foreign key           |
 | subtasks    | array      |                                |
 | completed   | boolean    | not null                       |
 | due_date    | date       |                                |
