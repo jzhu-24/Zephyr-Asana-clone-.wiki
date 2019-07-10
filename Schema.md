@@ -63,7 +63,6 @@
 | description | text       |                                |
 | creator_id  | integer    | not null, indexed, foreign key |
 | owner_id    | integer    | indexed, foreign key           |
-| project_id  | integer    | not null, indexed, foreign key |
 | column_id   | integer    | not null, indexed, foreign key |
 | parent_id   | integer    | indexed, foreign key           |
 | subtask     | boolean    | not null                       |
