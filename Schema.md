@@ -66,7 +66,7 @@
 | column_id   | integer    | not null, indexed, foreign key |
 | task_id     | integer    | indexed, foreign key           |
 | subtasks    | array      |                                |
-| completed   | boolean    | not null                       |
+| completed   | boolean    | default: false                 |
 | due_date    | date       |                                |
 | created_at  | datetime   | not null                       |
 | updated_at  | datetime   | not null                       |
